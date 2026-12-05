@@ -1,11 +1,9 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Adarsh Jha: analytics, automation, operations" width="100%">
-</p>
+# Adarsh Jha
 
-<p align="center">
-  <a href="https://linkedin.com/in/ajha04"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://shuffler.io"><img src="https://img.shields.io/badge/Shuffle-shuffler.io-F85A3E" alt="Shuffle"></a>
-</p>
+**I turn messy operational data into decisions.**
+Analytics · Automation · Operations · Pune, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/ajha04)
 
 I work with data and automation. I like taking a process that depends on someone copying numbers between systems and turning it into something that runs on its own, with checks that tell you when it goes wrong.
 
