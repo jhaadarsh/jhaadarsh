@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Adarsh Jha: analytics, automation, operations" width="100%">
+  <img src="assets/banner.svg?v=2" alt="Adarsh Jha: analytics, automation, operations" width="100%">
 </p>
 
 <p align="center">
